@@ -29,3 +29,8 @@ Welcome to the ml-2021 wiki!
 3. Non-clustering - find structure in a chaotic environment
 3. shorten your program would be the outcome! IDE to implement learning algo: **Octave/Matlab**
 
+# supervised learning - cost function
+1. h0(x) = 0o + 01x (hypos-thesis function)
+2. Squared error cost function, 1/(2m) Sum of (h(x) - y)^2, an average difference (actually a fancier version of an average) of all the results of the hypothesis with inputs from x's and the actual output y's.
+3. The mean is halved (1/2) for the convenience of the gradient descent, as the derivative term of the square function will cancel out the 1/2 term
+4. 
