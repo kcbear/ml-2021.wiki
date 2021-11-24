@@ -61,10 +61,12 @@ Welcome to the ml-2021 wiki!
 
 # Gradient Descent For Linear Regression
 1. partial derivative term of J(0o,01)
-2. recall equations:
+2. recall equations from Linear Regression Model:
 eq(1) - **h0(x) = 0o + 01x**
 eq(2) - **J(0o, 01): 1/(2m) Sum of (h0(x) - y)^2,**
 3. substitute with the eq(2) in partial derivative term of J(0o,01), then further substitute eq(2) with eq(1)
 4. calculate the deriv term when (0o)j=0, (01)j=1
 5. There is no local optima for J(0o, 01) in linear regression. Other than global optimum. Not guarantee to find global minimum for any function J(0o, 01)
 6. without needing these multiple steps of gradient descent. That other method is called the normal equations method. But in case you've heard of that method it turns out that gradient descent will scale better to larger data sets than that normal equation method
+
+#
