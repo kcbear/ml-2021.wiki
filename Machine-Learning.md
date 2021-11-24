@@ -30,8 +30,8 @@ Welcome to the ml-2021 wiki!
 3. shorten your program would be the outcome! IDE to implement learning algo: **Octave/Matlab**
 
 # supervised learning - cost function, make a best straight line h0(x) which passes through these scattered data points
-1. h0(x) = 0o + 01x (hypos-thesis function)
-2. Squared error cost function, J(0o, 01): 1/(2m) Sum of (h(x) - y)^2, an average difference (actually a fancier version of an average) of all the results of the hypothesis with inputs from x's and the actual output y's.
+**1. h0(x) = 0o + 01x (hypos-thesis function)**
+2. Squared error cost function, **J(0o, 01): 1/(2m) Sum of (h0(x) - y)^2,** an average difference (actually a fancier version of an average) of all the results of the hypothesis with inputs from x's and the actual output y's.
 3. The mean is halved (1/2) for the convenience of the gradient descent, as the derivative term of the square function will cancel out the 1/2 term
 
 # cost function - intuition 1 (resolve only 01, one variable)
@@ -45,5 +45,26 @@ Welcome to the ml-2021 wiki!
 2. 2 variables -> 3D bowl shape plot 
 3. 2 variables -> yields a contour plot (ellipses/ovals), same color/contour line means they have the same value of J(0o,01) 
 4. the min of J(0o, 01) is the centre of the inner most circle in contour plot
-5.
 
+# Gradient Descent for minimizing the cost function J.
+1. start with 0o, 01, common hunch: 0o=0, 01=0
+2. like walking downhill, step by step
+3. might end up a set of local miniums
+4. iteration for j, compute with what has been provided and let variable assignments of end result as the last step
+
+# Gradient Descent intuition 1
+1. `a` is alpha, learning rate, always positive and no need to decrease over time
+2. derivative term
+3. go with baby step, J(01), 01 is a R number; 01 := 01 - a d/d01 J(01)
+4. θ1 eventually converges to its minimum value. Repeat until convergence
+5. Failure to converge or too much time to obtain the minimum value imply that our step size is wrong.
+
+# Gradient Descent For Linear Regression
+1. partial derivative term of J(0o,01)
+2. recall equations:
+eq(1) - **h0(x) = 0o + 01x**
+eq(2) - **J(0o, 01): 1/(2m) Sum of (h0(x) - y)^2,**
+3. substitute with the eq(2) in partial derivative term of J(0o,01), then further substitute eq(2) with eq(1)
+4. calculate the deriv term when (0o)j=0, (01)j=1
+5. There is no local optima for J(0o, 01) in linear regression. Other than global optimum. Not guarantee to find global minimum for any function J(0o, 01)
+6. without needing these multiple steps of gradient descent. That other method is called the normal equations method. But in case you've heard of that method it turns out that gradient descent will scale better to larger data sets than that normal equation method
