@@ -29,8 +29,21 @@ Welcome to the ml-2021 wiki!
 3. Non-clustering - find structure in a chaotic environment
 3. shorten your program would be the outcome! IDE to implement learning algo: **Octave/Matlab**
 
-# supervised learning - cost function
+# supervised learning - cost function, make a best straight line h0(x) which passes through these scattered data points
 1. h0(x) = 0o + 01x (hypos-thesis function)
-2. Squared error cost function, 1/(2m) Sum of (h(x) - y)^2, an average difference (actually a fancier version of an average) of all the results of the hypothesis with inputs from x's and the actual output y's.
+2. Squared error cost function, J(0o, 01): 1/(2m) Sum of (h(x) - y)^2, an average difference (actually a fancier version of an average) of all the results of the hypothesis with inputs from x's and the actual output y's.
 3. The mean is halved (1/2) for the convenience of the gradient descent, as the derivative term of the square function will cancel out the 1/2 term
-4. 
+
+# cost function - intuition 1 (resolve only 01, one variable)
+1. goal minimize 0o, 01 in J(0o, 01)
+1.1 baby step, minimize J(01)
+2. setting 0o as zero, substitute 01 in h01(x) and calculate the corresponding J(01)
+3. finding the lowest value of J(01) and thus 01
+
+# cost function - intuition 2
+1. goal minimize 0o, 01 in J(0o, 01)
+2. 2 variables -> 3D bowl shape plot 
+3. 2 variables -> yields a contour plot (ellipses/ovals), same color/contour line means they have the same value of J(0o,01) 
+4. the min of J(0o, 01) is the centre of the inner most circle in contour plot
+5.
+
