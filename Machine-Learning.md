@@ -69,4 +69,9 @@ eq(2) - **J(0o, 01): 1/(2m) Sum of (h0(x) - y)^2,**
 5. There is no local optima for J(0o, 01) in linear regression. Other than global optimum. Not guarantee to find global minimum for any function J(0o, 01)
 6. without needing these multiple steps of gradient descent. That other method is called the normal equations method. But in case you've heard of that method it turns out that gradient descent will scale better to larger data sets than that normal equation method
 
-# 
+# Linear Algebra
+1. Matrix and Vector, Vector is a n x 1 matrix
+2. computation efficient for having vectorisation
+3. matrix matrix multiplication is key for Gradient decent algo
+4. packing 1 matrix multiplication for numbers of operations
+5. identity matrix, inverse, transpose. 
