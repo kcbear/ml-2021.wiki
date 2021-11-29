@@ -75,3 +75,29 @@ eq(2) - **J(0o, 01): 1/(2m) Sum of (h0(x) - y)^2,**
 3. matrix matrix multiplication is key for Gradient decent algo
 4. packing 1 matrix multiplication for numbers of operations
 5. identity matrix, inverse, transpose. 
+
+# Linear regression with multiple variables/features
+1. features as vector
+2. simple hypothesis: h0(x) = 0o + 01x
+3. multiple: h0(x) = 0o + 01x1 + 02x2 + .... + 0nXn
+4. -> h0(x) = 0oXo + 01x1 + 02x2 + .... + 0nXn, X0 = 1
+5. -> h0(x) = 0^T X, transpose of 0
+
+# Gradient Descent for Multiple Variable
+1. J(0) = J(0o, 01, ...,0n)
+2. partial derivative of J(0) for terms of 00, 01, ..., 0n aligns with previous equation
+
+# Gradient Descent in Practice I - Feature Scaling
+1. scale with large difference (skewed/skinny ellipse in contour graph) will take a long time to identify global minimum as auxiliary 
+2. -1 <= Xi <= 1 range values, so that converging quicker
+3. mean normalisation, except for X0 as it equals to 1
+4. mean of X and range of X, i.e. max - min
+
+# Gradient Descent in Practice II - Learning Rate
+1. try alpha @ with 0.001, 0.01, 0.1, 1,.....
+
+
+
+# Cheat sheet
+1. identity matrix of 5x5: eye(5)
+2. 
