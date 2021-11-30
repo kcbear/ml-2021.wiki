@@ -96,6 +96,10 @@ eq(2) - **J(0o, 01): 1/(2m) Sum of (h0(x) - y)^2,**
 # Gradient Descent in Practice II - Learning Rate
 1. try alpha @ with 0.001, 0.01, 0.1, 1,.....
 
+# Features and Polynomial Regression
+1. quadratic fn, not reasonable at the far end as it drops
+2. cubic fn, sounds good as far end climbs up
+3. sqrt fn, flatten at the far end
 
 
 # Cheat sheet
