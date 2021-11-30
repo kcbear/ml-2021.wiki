@@ -1,5 +1,3 @@
-Welcome to the ml-2021 wiki!
-
 # WHY ML? - Gives computer ability to learn without explicit program it, Arthur Samuel (1959)
 1. understand data from large dataset
 2. application cant program by hand: e.g NLP, computer vision, autonomous
@@ -102,7 +100,8 @@ eq(2) - **J(0o, 01): 1/(2m) Sum of (h0(x) - y)^2,**
 3. sqrt fn, flatten at the far end
 4. new feature can be derive/defined by existing ones! and feature scaling is important! 
 
-
-# Cheat sheet
-1. identity matrix of 5x5: eye(5)
-2. 
+# Normal Equation intuition
+1. 0 is not a real number but 1D vector, cost fn J(0o, 01,...,0n)
+2. take partial derivatives = 0 for all 0x
+3. trick, adding the Xo with value 1 to form a matrix
+4. X is matrix of m * (n+1) and y is the m-D vector (actual value/expectation), 0 = (X^T X)^-1 X^Ty
